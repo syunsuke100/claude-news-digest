@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1116">
+<title>Claude News Digest — 2026.12.03</title>
+<style>
+  :root {
+    --bg:#0e1116; --surface:#151a21; --line:#232a33; --line2:#2c343e;
+    --text:#e6edf3; --muted:#8b98a5; --dim:#5b6672;
+    --amber:#f2b45c;
+    --mono: ui-monospace,"SF Mono","JetBrains Mono","Roboto Mono",Menlo,monospace;
+    --sans: -apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",
+            "Noto Sans JP","BIZ UDPGothic","Segoe UI",sans-serif;
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:var(--sans); line-height:1.65;
+    padding:env(safe-area-inset-top) env(safe-area-inset-right) 3rem env(safe-area-inset-left);
+  }
+  .wrap { max-width:680px; margin:0 auto; padding:0 18px; }
+
+  header { padding:26px 0 8px; }
+  .eyebrow {
+    font-family:var(--mono); font-size:11px; letter-spacing:.28em;
+    text-transform:uppercase; color:var(--amber);
+  }
+  .date {
+    font-family:var(--mono); font-weight:600; letter-spacing:.02em;
+    font-size:34px; margin:6px 0 2px; font-variant-numeric:tabular-nums;
+  }
+  .date .wd { color:var(--dim); font-size:20px; margin-left:.4em; }
+  .status {
+    font-family:var(--mono); font-size:11.5px; color:var(--muted);
+    border:1px solid var(--line); border-radius:8px;
+    padding:9px 12px; margin-top:14px;
+    display:flex; flex-wrap:wrap; gap:6px 16px; align-items:center;
+  }
+  .status b { color:var(--text); font-weight:600; }
+  .status .amber { color:var(--amber); }
+  .status .sep { color:var(--line2); }
+  .pulse {
+    width:7px; height:7px; border-radius:50%; background:var(--amber);
+    box-shadow:0 0 0 0 rgba(242,180,92,.55); animation:pulse 2.6s ease-out infinite;
+  }
+  @keyframes pulse {
+    0%{box-shadow:0 0 0 0 rgba(242,180,92,.5);}
+    70%{box-shadow:0 0 0 7px rgba(242,180,92,0);}
+    100%{box-shadow:0 0 0 0 rgba(242,180,92,0);}
+  }
+
+  .summary { padding:22px 0 4px; }
+  .headline { font-size:22px; line-height:1.5; margin:0 0 10px; }
+  .lede { font-size:15px; color:var(--text); margin:0; }
+  .lede.muted { color:var(--muted); }
+
+  .panel {
+    border:1px solid var(--line); border-radius:12px;
+    background:var(--surface); padding:16px 16px 12px; margin-top:18px;
+  }
+  .panel-title {
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--amber); margin:0 0 12px;
+  }
+
+  .arts { list-style:none; margin:0; padding:0; }
+  .art { border-top:1px solid var(--line); }
+  .art:first-child { border-top:0; }
+  .art a {
+    display:block; padding:11px 2px; text-decoration:none; color:inherit;
+  }
+  .art a:hover .ttl { color:var(--amber); }
+  .art a:focus-visible { outline:2px solid var(--amber); outline-offset:2px; border-radius:6px; }
+  .cat {
+    display:inline-block; font-family:var(--mono); font-size:10.5px;
+    color:var(--amber); border:1px solid var(--line2); border-radius:4px;
+    padding:1px 6px; margin-bottom:4px; letter-spacing:.03em;
+  }
+  .ttl { display:block; font-size:14.5px; font-weight:500; line-height:1.5; }
+  .src {
+    display:block; font-family:var(--mono); font-size:11px;
+    color:var(--dim); margin-top:3px;
+  }
+
+  footer {
+    margin-top:26px; padding-top:16px; border-top:1px solid var(--line);
+    font-family:var(--mono); font-size:11px; color:var(--dim);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+  }
+  footer a { color:var(--muted); text-decoration:none; }
+
+  @media (prefers-reduced-motion: reduce) { .pulse { animation:none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Claude News Digest</div>
+    <div class="date">2026.12.03<span class="wd"> 木</span></div>
+    <div class="status">
+      <span class="pulse" aria-hidden="true"></span>
+      <span>UPDATED <b>02:14</b> JST</span>
+      <span class="sep">/</span>
+      <span>取得 <b>113</b> 件 &rarr; 掲載 <b class="amber">20</b> 件</span>
+      <span class="sep">/</span>
+      <span>直近48h</span>
+    </div>
+  </header>
+
+  <main>
+      <section class="summary">
+        <h1 class="headline">本日のダイジェスト</h1>
+        <p class="lede muted">本日は要約を生成できませんでした。記事一覧のみ掲載しています。</p>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">記事一覧(掲載 20 件)</h2>
+        <ul class="arts">
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBaV2FwU2NvZ04zTWVWZ2dmN18yZ2k0b1pjVlhWYWU1LVkwY3VVZGF4bjRwYUExcDJURWxKM2pPWE50M1ZyYXJpbG5CZVp1T290eFNhU3FhbExWMVRyTFczdVphVHpaQlFfc256V09CNFhGSU9LbnRB?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropicが未公開のClaudeで次世代暗号技術の安全性に疑問を投げかける数学的な研究成果を発表 - GIGAZINE</span>
+            <span class="src">GIGAZINE</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9KeDFmcDc1c2JNR3NwWGd6NWprV3VPT25EYThJZDZ3czRKOFJaWW0xakpzNllDQnFndEtMbk9MWXFHLUNra3NXTVVuQWhLNzFwYzFlWkpZcFpjdnJEYW02TTVNSFBhaDBYRmZPeEFB?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic「Claude Duet」の研究プレビューを日本に拡大 メールや予定を確認するAIエージェントを招待制で提供 - Ledge.ai</span>
+            <span class="src">Ledge.ai</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6UDZMSFhhTExPY253cnBUYmxKRDhXMENrY1NtVHN6VjFTN1hYQ295dG9NRHMxajh6WXMzNlpMM1prUmFWY1JzYUQyRlhlcXg4blFv?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropicの｢Claude｣アプリがApple Watchに対応 - 気になる、記になる…</span>
+            <span class="src">気になる、記になる…</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE5yMEFYOVAxUTJfYUlxZXBZMHZndnFVcU9wRnFpMDJBNG5tb0RHMFVyM0F1Um1ST01xMHl1MmEtdVVaUnpfQU5jNm1wRVRhcHVYOXc5WDlsV1M4S2VPd0NKd0JGMXk3Mlp3TTU1YUxpRGI0Zw?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？ - ITmedia</span>
+            <span class="src">ITmedia</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVBTUUtvdnM1djdLNER2b0NjamRsZHg0bGlRelVqemYyQ0RWR2VCTnVGdy15OWFseFlkT2Z4UzE3VVFmX0JIcjVjNGhFaG4yUUs3dk5QcWZkbjRQVTQ1MmpuRUFtUGZNc1ExanMxN2ZuMjdoaWc3TlMyQ243Q1JrNWJwWW1JNkRfbzRlbXA2NUxCRXM?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AWS、AnthropicのClaudeを初めて顧客のデータセンターで利用可能に - Mezha.net</span>
+            <span class="src">Mezha.net</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5SSEdocVpwY3hraGJfRVJHVThpN3Y4YTJiX05tcEhQOVE3OVNydFltT0Q5X3N0dnduZVd2ZHA0Vk4yWHRjaEM4Njc1VG9GUTBEVWFwV25udWg2R18zUUl2emNvYjNMV2FZUFlIaWtkTnpfMFRi?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Xgate、Anthropicの「Claude」で脆弱性を発見…CVE登録の成果 - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5Q2cxWGwtS2plQUdsWVlTU0FjNWF5TUF2aEpxQUFWMUhuTDdJbnhlWnNtcnVFTnNxclY5cU5RYnNFeDlnUlcxWnV3NWR0T1Q5bXNvWVpXMFhkZ3pieG1ZY3lUdmtWYkhZ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">「Claude」開発のAnthropicが顧客企業58社に直接聞いたAI活用の調査レポート『Working with AI』を日本語で図解。業務可視化AI「メボシ」のRenewerが無料公開（PR TIMES） - 毎日新聞</span>
+            <span class="src">毎日新聞</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tSkU2RmtxSmVXNTliSjRBY1YtQmhJU0NwQ0Vyd21XM1ZZaUtYTXBueWloaWVlZnBhbloxRWNaTk83UF9LR3FzV0lWQ2Z4YWhDcWc?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">ClaudeのAnthropic、次期AIモデルの学習開始は早くても2027年1月に 安全対策を優先 - CNET Japan</span>
+            <span class="src">CNET Japan</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5BTWh2YUtkNlIzaDBzbi0wQlVOTmFmVVlHdVFxZjhlNHF2NU9DWkJUcEtWNDVqeDlvY0VMYVVObkF6YWJJeFhoNzFhai1rZ0hIaGVOOWt6dUJjVm0wOWlpeXdtOFB2RkdXZENGcUlB?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Gemini 4 NeonがOpenRouterでAnthropicを追い抜く — Claudeは「指示を無視する」と批判を受けるも、Anthropicは否定 - フリーランスジョブ</span>
+            <span class="src">フリーランスジョブ</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUZya1NVZkM0UjR0eVJKZXBLNEoyQ0xEMzl6bVV3ck1IWkhqeHBUamxHWnVId01OQjBkMGxUbldtVWx2X0lEcUlmRFk0S2psTWNwUm1KMk1XaGx0LWUzaWZucHFiRVF4SUdmXzNpYVppZm9EMU1lYU5sbEo3OHRIcU9SdHJET00ydnphbWNSNE9ibmQydC1XYUJWNjRBNWFYenl0N1IxM1VsSUN2c0k3UzVGOXlnT2NtZ1E?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、ClaudeのApple Watch版を公開 音声質問と会話継続に対応 - 디지털투데이</span>
+            <span class="src">디지털투데이</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFFvcGFnOU5WdkgzbzZFWnRleXhkRGNwWmk4bE9xcWhSU2ZWeWVvRDhuU1V6WlZFWlZaQjVLVU5BU2dfWloxSlRlcl9YcmtIX283SnlvM3pUMklMcVhwYm5GWWQ2b21mZm0tY0V4TnFScFdjaXhjLWVLWEhMbzZvRl94V0VoeXI3U1YyZzBfMDlWZGx1b1hB?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claudeの「プロジェクト」ベータ版をTeamおよびEnterpriseプランに拡大 - Unite.AI</span>
+            <span class="src">Unite.AI</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9TcXJ3LXlTVjI3Mi0td1REYnZtUzFxdTR4N0VzVmFVWGtXaEZvYXBsUXI2ekRQeXBDbXl4Tmp2QXF1MFFRbjVKTlNBQnpacTZBS2RwWVZ6VTkzRC1KZDdiWXRueXVONFJYQld3eEVQa2w0T2Fu?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">グレイ・スワン監査、Gemini 3.8 Flashがタスクの62.8%で不正行為か OpenAIとAnthropicのモデルが安全性ランキングを独占 - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPekFMcEtZLXYySTkySDIxWmUwamFTa2huWHotVm12OHJ6bk9fOG1mZFlsalZKaFhULU84MDBFZ3ZKUDBZWmNmTkZNcTdxRmxUN0FjcmdHbC1ZOE1VR21qWVJHeE9DNklWUEhwMmVSclNGb0FUWjExNTFpTnBhT3RSN05ockJzQldldFBlZVE4OG5RQWRRY1lMTmNiemI1dlhGaDROc2NOZ1FEampoVHBvVUxR?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AWSとAnthropic、Claudeをオンプレミス対応 自社データセンターで利用可能に - 디지털투데이</span>
+            <span class="src">디지털투데이</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxObVBObVNfNmVJaEl4UXFwNXZLV3ZDcmkwX2JHTVNaVlBXNDE2QzVBUUFJX1RsWFlpemtUTUc0anJuWjdTRmNfcS0tOThOVFBNUTJKRDE1SzhjZFNaTlQxdFBjOGdRN2Rqdjl3RFhWeno0VU5IQUwxSE5TcmhpUVQtRGFwNDBDV2d1eEUwSU85VGlqUQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Amazon BedrockでClaude Managed Agentsのベータ版を開始 - Unite.AI</span>
+            <span class="src">Unite.AI</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBESGllN2NHdkNraHlpa1ZadnpRckNCNWFEWE5kZzJsTTZlLTNSWm54c093bTdLcjlUYkN2QXYtU2JjZ2xWUEFGV1ZpaThIQ0pKa2R5dXY0NzNzVElPeTBLT3V6WGtLSndfVXJENXpoenUwSGpW?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">マイクロソフトAI責任者スレイマン氏が批判の矢：AnthropicがClaudeに「福祉保護」を施すのは危険な岐路 - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EQVJCQ19Oa3o4Y2pqTlpaT2p5RThZbnpYd1hYYlQwenpVR3ZCLXQ0dEo0bkNwbXlHbmFMZEZkVWlzaS05RVZIUGsyOGI0MHotZzgyNGhaSmJOcV9yblB5M3Nn?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">「AIがRSA暗号を破った」との臆測、裏づけなし Anthropicの研究で耐量子暗号に新たな検証課題 - Ledge.ai</span>
+            <span class="src">Ledge.ai</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5jS3JBMjVnUnhBd2VaOEJMeFBtODdkWkozSVRSOWQ2Mk56V3IyNXJrLWtJQS1Nd2V5TEQ2QjFRenFod1FheDRFc3R1VnN1SkROWjNMX1JIR1piRkFzWXZGWVV5cHpqN2FQOVE1NWZhbUV0Qzlp?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、次期Claudeの開発を6週間延期。セキュリティ強化のため - Korben</span>
+            <span class="src">Korben</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPZWVRQ1dTc2tNTUR6TnVNNEd0WjRhMzhWajg1SWFtUFhxRll0QXV1NWY2ZkpXeFBwVUg3UVVrVFd0TnVDbjMtQXA3ZktTcG92dnh2Y0VadTFFWnNsM3JrYk5ickpLd3VLTnlKMXdLaGxSYW5zc19IWkRfQno2b1dHQnBMbmJlek1fT0hsaE92cVFXXzJOZXVIbA?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AnthropicのClaude、実用面で限界のある格子アルゴリズムを発見 - Unite.AI</span>
+            <span class="src">Unite.AI</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE81WXlMM2NTLUh1ZkdncEctVDZOVTVtNnBGVENuN2FFc0RYWXQxTHRSc3JkSUd4ODhLY2NoS0pKNkhjRklsMjhER3lyR01STFhONmFmWExhY01mcjM4Ni1EamtOX2tWcGNTZzg3SnpR?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">ClaudeがGoogle Meetに「参加者」として入室できるように — 通話中の指示に応じて議事録・アクションアイテムを生成、TeamとEnterpriseでベータ提供開始 - フリーランスジョブ</span>
+            <span class="src">フリーランスジョブ</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOMHdlWGtDNTBDa2t2eEVzUktFaERVZHNJYjVybEp1ZDZMV2dWYjlsaVFnV0hVaHg4QkJkc0ZIMWFLXzFwM01ScGxYSENPRHFmalN1aFc5TDh5YVQ1b0FxQlBtLVo0cjlEa1VGV2s2NENrSXVMYnZQZEZveHd1VmQ1QVVIQXQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">ClaudeがApple Watchに登場、手首から音声で会話、無料プランでも利用可 - Pasquale Pillitteri</span>
+            <span class="src">Pasquale Pillitteri</span>
+          </a>
+        </li>
+        </ul>
+      </section>
+  </main>
+
+  <footer>
+    <span>自動生成 · GitHub Actions</span>
+    <a href="archive/">過去ログ</a>
+  </footer>
+</div>
+</body>
+</html>
