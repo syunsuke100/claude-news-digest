@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1116">
+<title>Claude News Digest — 2026.12.08</title>
+<style>
+  :root {
+    --bg:#0e1116; --surface:#151a21; --line:#232a33; --line2:#2c343e;
+    --text:#e6edf3; --muted:#8b98a5; --dim:#5b6672;
+    --amber:#f2b45c;
+    --mono: ui-monospace,"SF Mono","JetBrains Mono","Roboto Mono",Menlo,monospace;
+    --sans: -apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",
+            "Noto Sans JP","BIZ UDPGothic","Segoe UI",sans-serif;
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:var(--sans); line-height:1.65;
+    padding:env(safe-area-inset-top) env(safe-area-inset-right) 3rem env(safe-area-inset-left);
+  }
+  .wrap { max-width:680px; margin:0 auto; padding:0 18px; }
+
+  header { padding:26px 0 8px; }
+  .eyebrow {
+    font-family:var(--mono); font-size:11px; letter-spacing:.28em;
+    text-transform:uppercase; color:var(--amber);
+  }
+  .date {
+    font-family:var(--mono); font-weight:600; letter-spacing:.02em;
+    font-size:34px; margin:6px 0 2px; font-variant-numeric:tabular-nums;
+  }
+  .date .wd { color:var(--dim); font-size:20px; margin-left:.4em; }
+  .status {
+    font-family:var(--mono); font-size:11.5px; color:var(--muted);
+    border:1px solid var(--line); border-radius:8px;
+    padding:9px 12px; margin-top:14px;
+    display:flex; flex-wrap:wrap; gap:6px 16px; align-items:center;
+  }
+  .status b { color:var(--text); font-weight:600; }
+  .status .amber { color:var(--amber); }
+  .status .sep { color:var(--line2); }
+  .pulse {
+    width:7px; height:7px; border-radius:50%; background:var(--amber);
+    box-shadow:0 0 0 0 rgba(242,180,92,.55); animation:pulse 2.6s ease-out infinite;
+  }
+  @keyframes pulse {
+    0%{box-shadow:0 0 0 0 rgba(242,180,92,.5);}
+    70%{box-shadow:0 0 0 7px rgba(242,180,92,0);}
+    100%{box-shadow:0 0 0 0 rgba(242,180,92,0);}
+  }
+
+  .summary { padding:22px 0 4px; }
+  .headline { font-size:22px; line-height:1.5; margin:0 0 10px; }
+  .lede { font-size:15px; color:var(--text); margin:0; }
+  .lede.muted { color:var(--muted); }
+
+  .panel {
+    border:1px solid var(--line); border-radius:12px;
+    background:var(--surface); padding:16px 16px 12px; margin-top:18px;
+  }
+  .panel-title {
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--amber); margin:0 0 12px;
+  }
+
+  .arts { list-style:none; margin:0; padding:0; }
+  .art { border-top:1px solid var(--line); }
+  .art:first-child { border-top:0; }
+  .art a {
+    display:block; padding:11px 2px; text-decoration:none; color:inherit;
+  }
+  .art a:hover .ttl { color:var(--amber); }
+  .art a:focus-visible { outline:2px solid var(--amber); outline-offset:2px; border-radius:6px; }
+  .cat {
+    display:inline-block; font-family:var(--mono); font-size:10.5px;
+    color:var(--amber); border:1px solid var(--line2); border-radius:4px;
+    padding:1px 6px; margin-bottom:4px; letter-spacing:.03em;
+  }
+  .ttl { display:block; font-size:14.5px; font-weight:500; line-height:1.5; }
+  .src {
+    display:block; font-family:var(--mono); font-size:11px;
+    color:var(--dim); margin-top:3px;
+  }
+
+  footer {
+    margin-top:26px; padding-top:16px; border-top:1px solid var(--line);
+    font-family:var(--mono); font-size:11px; color:var(--dim);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+  }
+  footer a { color:var(--muted); text-decoration:none; }
+
+  @media (prefers-reduced-motion: reduce) { .pulse { animation:none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Claude News Digest</div>
+    <div class="date">2026.12.08<span class="wd"> 火</span></div>
+    <div class="status">
+      <span class="pulse" aria-hidden="true"></span>
+      <span>UPDATED <b>16:24</b> JST</span>
+      <span class="sep">/</span>
+      <span>取得 <b>57</b> 件 &rarr; 掲載 <b class="amber">20</b> 件</span>
+      <span class="sep">/</span>
+      <span>直近48h</span>
+    </div>
+  </header>
+
+  <main>
+      <section class="summary">
+        <h1 class="headline">本日のダイジェスト</h1>
+        <p class="lede muted">本日は要約を生成できませんでした。記事一覧のみ掲載しています。</p>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">記事一覧(掲載 20 件)</h2>
+        <ul class="arts">
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE53T2RXdnNyWlR2b1hlZkl3NWxUSno0NU9UUkN4Sk92ckpReVB2LTF0S2dHa1hsVFd5aV84bloxeUtBanR6dDFkS1dwOE9TeXg4aEJodkE1MFhWZzZISy0zdjd0RmxFSW5IVEhTejItR05GV0VvaUhhd2ZDSnp5TlE?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic数学者、Claudeを使い「ABC予想」を証明したと主張 証明は未公開 - Yahoo!ニュース</span>
+            <span class="src">Yahoo!ニュース</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9nMFhRUHVYbjNvbWlxRHJDaVlCTVpEdjg2NlB6X3ZDSmRJT2hvM0FxYVJwcEVKU05relVieEFBWUdNU1lXQ0VJQVN5T2RtN2FyTG9uUDBvek8wdkVpdzdLVmhfNUhTZ2Z1UjZheg?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">米Anthropic、量子回路設計にClaude活用 計算リソース推定量を削減 - 日経クロステック</span>
+            <span class="src">日経クロステック</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFAzM2xSUVRMOEtYQ2t5dDhkNnk3QXBrYzBrenV5NXJ2bVIyY3lkTGhyTVRKRnpSOGc1YnRvVkhsRmgwd1Q4MC15Y2tpSE5NYjBHOTN4blpmM0taSHlWOEZmWEdmYTdwdlQ0UTVZdmlleVNWdGE0?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropicの数学者が再び震撼弾：Claudeでabc予想など数十の難問を攻略、完全証明は未公開 - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE53THdvTzJxa0F2M19jLWxtNDE1eFp4VTJzZTFDZWxWVWdKTXNXZDFYbmlmNXZKbDFHU0xGQzg2Zng2aWhKbGw5cUR0UTFyak9Ga2lUcGJ5VTRXVUZtWk1HTV9oQW9QWDdDc3BKTGhadExkQQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術（1/3 ページ） - ITmedia</span>
+            <span class="src">ITmedia</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcFgtZTJROFNPTTFFeTRQLXBaSFViTkN4ZGkxNjJrYU9qelNNeEllN3pacXFZN3cxRlhmS3BBODhWZVNGUGNUdEtGcGN1UF81WWl4cm1zcDJwR3o1VWhORWxRZlRGWWFtV2diMGVsangwai1FcXplbUIwTHNGa0VUUm9DaG1VQUJ6QWhjNkJ2MGZLamRRUWxQWG5LMncwZDY1cjdZSFd4aHN2VlRTWmc4YlFaSndINnZpSjNia3JMSzRUMmdQVVI2TmJxTEpXbW1GMzFoTXhXYw?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">The “Biggest Threat to Anthropic”? Claude Opus 5.5 Quietly Rewrote Terms in 42.8% of Enterprise Prompts in One Test - TIKR.com</span>
+            <span class="src">TIKR.com</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xRVdVQlhOWmFlTEY2QjN1d1QtYU52YnRqNkhFX2NBY0hIdHhCZWRaS2pJT3EyYlFYYTNBWHk3S1k1QWVzV0RUWUs1TQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">塩漬けの基幹システムを、誰が読み解くのか――NSSOLがAnthropicと提携、Claude Codeでレガシー移行に挑む - ThinkIT</span>
+            <span class="src">ThinkIT</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOdThpMmtDZm9FSGtEV2FKbHlpR2sxRlQ1MG1EUGs2Wk1GX19qNDRfWTRKUmxSTUE1V2hZdDdMVWY3Y0JQcEpIYUVJcHN1bF8wWTBBVU1KS1ZZMkFvOTdIbUY2UzBoXzFicUNYelozR0FqaUduSkwwMVBwdkY4QzdIZg?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic数学者、Claudeを使い「ABC予想」を証明したと主張 証明は未公開 - UQライフ</span>
+            <span class="src">UQライフ</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5CMVpjbmRxR1d3TFY1WEhUU01FV2dSeEstSkZ1TzloSE1ZbF9fakVjSDRqZDN1ZVgzQlJMc0s3YVJWblZMbFV6Ym1ZLXVhUUxTN2RabXNSRnMyRUZRMGdNSElhWW1Dak8yR3NRSg?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き（1/2 ページ） - ITmedia</span>
+            <span class="src">ITmedia</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vLXp3V1lZZjhCaDJUd2x1cTVrcDFjc1VSVkJWa2xhMnhLbjVWdEVhYk5jRUZOLVFybGtYSGxaYXJtX0ZGZUpVMUw0WnBGNUVzWHhNVGF6WnE2Zw?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AnthropicのCJ Avilla氏：エージェントに必要なのは「許可」クリックではなく、署名済みの権限上限だ - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE80TVV4ZEM3X1pJd09jUFZOYkRhcExFQ2dwMWRKUHdtT0pLd3RBN0kzVXRMZGxYR0R3b3diTkN3cjJLQnFpMmlsV0ZyMGtMNHdVaWxDbEd2b0FiQnZZbG9WdG9rRUVwbzVK?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">オフィスちゃたに、CxOを目指す人のための対話型コーチングAI「ちゃたにコンパス」をAnthropic社のClaudeで刷新し、無料公開 - ニコニコニュース</span>
+            <span class="src">ニコニコニュース</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE45cEQ0dEh3WHI2NmZNRE1HYURjWldrbnI0czRlQm1keW5PbWI0Qng1V3NoLXN4RHlJYzVSNkwteG9JZ2NGbDlNRXBFWU1NcW5mTGN1RUZtQ0lnQzhYRU4weWRoalc5bXJXb0hVUmxWenpzaWdk?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Knowledge Wikiをオープンソース化：構築フェーズの蒸留でクエリ時の重複推論を代替 - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ESmNCUzZ4Z1U2ZmV0aGZUaWNaLXJ0Z2RwMmhSZ3g3UmUyZTdCYmJPbTJvNmlkcXdHTDNsSDl6TnNweXFSYTdEUXc0b25CRDhjZW1mSElySFF4Y002TGc?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">機械への信頼 — CJ Avilla、Anthropic｜AI Engineer - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9nNTdhQkdWcVRQLXExY01UNU13VXJmUENxd0l2djU2NS1xOGduX0ZGelVKME1fRm9id1pUdHFYd21oYUdIT1JFdVlpdWJGUmQzdl9kWkM2dklBWGh0eTNOZHgteFpSNWZONC10QVczMVVXZEZCZ0FOTTNwX0g5QQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropicが未公開モデル3種を含む歴代AIモデルの開発進行度をOpenAIの要求に応じて公開＆「パープレキシティ」を指標として使うことの問題点も指摘 - GIGAZINE</span>
+            <span class="src">GIGAZINE</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiO0FVX3lxTE1nTnVDa2h3Q1VvVjQtWTlMTEJWYndaUGdNMDJTSGxyVkNFalQ0M3pnRTNHbGY5QS0xcGlr?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術 (ITmedia AI＋) - Howl.Link</span>
+            <span class="src">Howl.Link</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1EemdBeXp2Yk5RNnBKOGVWNlJzZW9jNTZlVnNTeG1OUUZBNmNadlNRb0RwSWlab1pxbHlJcXBrc3JnMlliMWdrYl9WelgydVBiQW1fZk1nT2VGSUZtTmFZUW9UblVvQWp6WnNaZHhB?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">「解決済み」のはずの脆弱性がIPO直前も再現可能だった——AnthropicのClaude、1年以上放置された開示報告の実態をIEEE Spectrumが報じる - フリーランスジョブ</span>
+            <span class="src">フリーランスジョブ</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5FZ29xa0lVbWdvbmJzcV9ScDd6VDZpejYyUVRtYlVpS3phaUtrR2w5V0d2QWN1aEtHNWNRWFRqc0JsQ1d1ckhJWDB4akoyWFUzOFkweU9RRk1IaDdrN1hsbXFnTFk4ODltZkpvYmxoVzQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">第49週：GPT-6.2 Cyber、Dots、そして腕時計上のClaude - OrcaRouter</span>
+            <span class="src">OrcaRouter</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX0RXSXNtMXVETnlsTWRNeGJKczd2WU1yaDBrM0dBbDJQUzRNYVJsbWExcjR2Wko1X09tWFdGVzlYVTk4WDRjaUEwOURwSDVsMXN1djdBQ1FMemdnREd1bmRiUzZ6Si05aWN6ZElMeVNFRUtSdXBCaEVNejZJYWlodkpYRHhZelEyNzZsZFA2RDhMU2pBMEZXbkFrSDl2SWk0dGJpSHBSTVVTOG9lNUhyNXJmZ3IzeTRBQW00TzdZNGVWOXpIUUFvX051YjdrajA4QnRocXhEQVBncjNHcVB5V1hkbkRXUQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Satya Nadella Says Copilot Fusion Leads Coding Agents at “Up to 67% Lower Cost per Task.” A Warning for Anthropic’s Claude Code - TIKR.com</span>
+            <span class="src">TIKR.com</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQQUk0NnJERUZVU3ltYXhwWDlySF8tUU9wazVYRndGNDdSOTRKVW42SlVlcG9WeThrNC1oenNNaTZYdjB4R0VBNTRIVm1BMFEwTHlZeXBUUTlEZVRUbklyaDBDdGZreHFuRnZDRy1sMEtNTEFmMmhJYXFhV1JtVDZocWJZUloxbnVRX3lpYXBXdy1JVEdGQW51U3pzcXBObHZOOUMwemxmSVdfakZETjh0MUp5U1RFWmRfZ2RBdk84TQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、AIコーディング拡大でGit運用刷新 自社製「Scion」に移行 - 디지털투데이</span>
+            <span class="src">디지털투데이</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWU5cUwzbWpXX2ltOEpCSy1sOXQ5aUt3VVhMdzAxeDVWQ0VWeHVXYzMwZEQ3d3FxV3U1MFhuQXhHanltMW81elNJRF9YOGdyZ3BSVUhXQXRkNk9TNHBqLVlXQ3pmUE1iVFBUTFVBR0gyYzQ3Yl85MERCRzhDdlVuM25R?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic was incorporating 2,500 software changes a day in May. Then it hit 30,401 in one day. - Business Insider</span>
+            <span class="src">Business Insider</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Can coding agents accelerate social science? - Anthropic</span>
+            <span class="src">Anthropic</span>
+          </a>
+        </li>
+        </ul>
+      </section>
+  </main>
+
+  <footer>
+    <span>自動生成 · GitHub Actions</span>
+    <a href="archive/">過去ログ</a>
+  </footer>
+</div>
+</body>
+</html>
