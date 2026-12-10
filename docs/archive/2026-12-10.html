@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1116">
+<title>Claude News Digest — 2026.12.10</title>
+<style>
+  :root {
+    --bg:#0e1116; --surface:#151a21; --line:#232a33; --line2:#2c343e;
+    --text:#e6edf3; --muted:#8b98a5; --dim:#5b6672;
+    --amber:#f2b45c;
+    --mono: ui-monospace,"SF Mono","JetBrains Mono","Roboto Mono",Menlo,monospace;
+    --sans: -apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",
+            "Noto Sans JP","BIZ UDPGothic","Segoe UI",sans-serif;
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:var(--sans); line-height:1.65;
+    padding:env(safe-area-inset-top) env(safe-area-inset-right) 3rem env(safe-area-inset-left);
+  }
+  .wrap { max-width:680px; margin:0 auto; padding:0 18px; }
+
+  header { padding:26px 0 8px; }
+  .eyebrow {
+    font-family:var(--mono); font-size:11px; letter-spacing:.28em;
+    text-transform:uppercase; color:var(--amber);
+  }
+  .date {
+    font-family:var(--mono); font-weight:600; letter-spacing:.02em;
+    font-size:34px; margin:6px 0 2px; font-variant-numeric:tabular-nums;
+  }
+  .date .wd { color:var(--dim); font-size:20px; margin-left:.4em; }
+  .status {
+    font-family:var(--mono); font-size:11.5px; color:var(--muted);
+    border:1px solid var(--line); border-radius:8px;
+    padding:9px 12px; margin-top:14px;
+    display:flex; flex-wrap:wrap; gap:6px 16px; align-items:center;
+  }
+  .status b { color:var(--text); font-weight:600; }
+  .status .amber { color:var(--amber); }
+  .status .sep { color:var(--line2); }
+  .pulse {
+    width:7px; height:7px; border-radius:50%; background:var(--amber);
+    box-shadow:0 0 0 0 rgba(242,180,92,.55); animation:pulse 2.6s ease-out infinite;
+  }
+  @keyframes pulse {
+    0%{box-shadow:0 0 0 0 rgba(242,180,92,.5);}
+    70%{box-shadow:0 0 0 7px rgba(242,180,92,0);}
+    100%{box-shadow:0 0 0 0 rgba(242,180,92,0);}
+  }
+
+  .summary { padding:22px 0 4px; }
+  .headline { font-size:22px; line-height:1.5; margin:0 0 10px; }
+  .lede { font-size:15px; color:var(--text); margin:0; }
+  .lede.muted { color:var(--muted); }
+
+  .panel {
+    border:1px solid var(--line); border-radius:12px;
+    background:var(--surface); padding:16px 16px 12px; margin-top:18px;
+  }
+  .panel-title {
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--amber); margin:0 0 12px;
+  }
+
+  .arts { list-style:none; margin:0; padding:0; }
+  .art { border-top:1px solid var(--line); }
+  .art:first-child { border-top:0; }
+  .art a {
+    display:block; padding:11px 2px; text-decoration:none; color:inherit;
+  }
+  .art a:hover .ttl { color:var(--amber); }
+  .art a:focus-visible { outline:2px solid var(--amber); outline-offset:2px; border-radius:6px; }
+  .cat {
+    display:inline-block; font-family:var(--mono); font-size:10.5px;
+    color:var(--amber); border:1px solid var(--line2); border-radius:4px;
+    padding:1px 6px; margin-bottom:4px; letter-spacing:.03em;
+  }
+  .ttl { display:block; font-size:14.5px; font-weight:500; line-height:1.5; }
+  .src {
+    display:block; font-family:var(--mono); font-size:11px;
+    color:var(--dim); margin-top:3px;
+  }
+
+  footer {
+    margin-top:26px; padding-top:16px; border-top:1px solid var(--line);
+    font-family:var(--mono); font-size:11px; color:var(--dim);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+  }
+  footer a { color:var(--muted); text-decoration:none; }
+
+  @media (prefers-reduced-motion: reduce) { .pulse { animation:none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Claude News Digest</div>
+    <div class="date">2026.12.10<span class="wd"> 木</span></div>
+    <div class="status">
+      <span class="pulse" aria-hidden="true"></span>
+      <span>UPDATED <b>19:08</b> JST</span>
+      <span class="sep">/</span>
+      <span>取得 <b>140</b> 件 &rarr; 掲載 <b class="amber">20</b> 件</span>
+      <span class="sep">/</span>
+      <span>直近48h</span>
+    </div>
+  </header>
+
+  <main>
+      <section class="summary">
+        <h1 class="headline">本日のダイジェスト</h1>
+        <p class="lede muted">本日は要約を生成できませんでした。記事一覧のみ掲載しています。</p>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">記事一覧(掲載 20 件)</h2>
+        <ul class="arts">
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE03b3ctRWgzRFRhM0pfMENWb0wxZHIwT1Z0dUFvUE5RR0Q5U1gxalpLY0pSWnJnUFNkNFhYRlI1YWFXU2wxOGpFZGg1SGo0ajF4aFhoYUFabDJhekU1ZGdtTWJlSjl1UVVSUHRUVzFDSDl2WVJ0czBlMEUyVXVYN0k?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claudeを使った「暗号解読手法の開発」を禁止（CNET Japan） - Yahoo!ニュース</span>
+            <span class="src">Yahoo!ニュース</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1xX3BfcHRaYnNoS196V3N4WWJGZVJJZTJNZ2IxNFhLY08xVWZGMGo5VXkyMkZzRFV5MWRUeENWS0hnN0NoN3E0eTlrY094aDBGdWZweW4yR1dzNXZNNW85LWY4OVRKRkNsQ1E?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、「Claude」での暗号解読を禁止 - ITmedia</span>
+            <span class="src">ITmedia</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOQWxIejJ3eGcyTjl3SHNqSjFWR0NkMUFDX3lrVGxYblBBcVdNT3NVZmNqdHZmWnR6UTUtbzFmX25YWWtzSlBDelVsZlZlUDJSaC00N3lYRXZiUGJZODlZRTA1SXFvbFVNazR0S2paUVJoOTBYNHhnWnhOMldHeWRES1h3?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AnthropicがClaudeを用いた暗号解読手法の研究を禁止、利用規約の更新と安全対策の強化を発表 - GIGAZINE</span>
+            <span class="src">GIGAZINE</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPZzYyZzlOZXBEbDRTeEkyeGhqRVRheW5Mc0c5MWNLcDZESXNDTWhLWm9rUFN6bGs0bVJTYTFfQVMxT2tMY2k2cVd2X1RSU2w0dzRKejZ0U0FEd1BVN1dLYWFMVmtSNk9kMG5rYzBqWlctbWZHNzBneGI2dEswVHF4aU9zVUI?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">【速報】Anthropic、Claudeで暗号を破る手法の開発を禁止｜耐量子暗号も対象、Microsoftも「暗号を破るAI」に法規制を要求 - CRYPTO TIMES</span>
+            <span class="src">CRYPTO TIMES</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5DUTdna2RxVkdtTklBVFVrYjQxay1wWl9QUWF5RlV1bmtWNGFzb3lzdFltaVB5aS1CZlVDdXNORFNMLWxXYzZvNk1tcnl5MVYxc2FveXZJMHpSSl9kTHU1eDRjb2h4VkVFMHp3bHJB?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Claudeで作られた便利なアプリを無料で使える公式機能「探索」が登場したので触ってみた - au Webポータル</span>
+            <span class="src">au Webポータル</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTFBuYTRmYU55aWV0dE9Edk8tb2VVWFgtYWJvUkdJWkg3TVZldmR5aXl0b1pGZW1sY2djMDlYbEJyMHV3NGlvN25mamJRZjl4ZnlFNlJvQkRXLTZvVjVLWnF6bFVFbl9qSThPU3B5dzhiR1JtTXowaExYd0otWWhIVXc?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic数学者、ClaudeでABC予想も証明か、証明本体は未公開（ビジネス＋IT） - Yahoo!ニュース</span>
+            <span class="src">Yahoo!ニュース</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOb0p5ZGN1TnlTWkFQN2VzZFp6b2lJWmdCTmxYc3lFcmJlUHliTmtXSm1HTDlNYWhydjM0NjFzbU9kZU5XNXNxTmtlRFl2b3Z2QTNWU2VxNnVYNEFvTGkzV2JYOA?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claude Code v2.1.339を公開 Bedrock・Vertex・Foundry経由で「/model」からHaiku 5.5を選択可能に - 株式会社インプレス</span>
+            <span class="src">株式会社インプレス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzdNSzZzeWExS2pXN0o3blhudDdpRzBFNUpWUWlCSjdoRkhSRGZfbVFaaEYzNTFxTGM4VGV2Y1ktc2c3aUdtQmZYWUtEUUE3elg4LTROeHZQUXdvNmh0VjV6Yk5lSVhDSnduVVVpNWc0U0JROF9xcEFVZ0ZHSHo4VWxIUjRUT2hGdTN6Tk91Ry10T1ZLYUZNNnNaWWMybGhGUjhFNzZsQng?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claudeを使った暗号解読手法の開発を禁止 OpenAIと発見した暗号技術の数学的弱点、耐量子暗号への移行加速を促す|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ</span>
+            <span class="src">合同会社ロケットボーイズ</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGNiZmM3WjJxcV9ZbTh1M1hCdll1ZUxGQ0ItUkZHS0ZrVG1pblBRek5mdEY3Tk5BVzFPWDNVVmxXenltMWJVSm4teVBEREN0OGdONUdiNUdwa09VTG1zRW41Slp4NUh3VnAwS2dOOUNENHAtSlV2dDY0VVB6RHFlVEdJdzdweUlYS1lxUnljMFg1TWVRY0p0cm9fUENJWkd6bnNVd0VpSzZnNl9PZlVhOA?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claudeの暗号ルールを厳格化：ブロックされるもの - eSecurity Planet</span>
+            <span class="src">eSecurity Planet</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KUkFUUlJfcWt2WkNhci1kSEptYzZYUlhJX21NZWE2UGNISUdrcEFUbi1mRm9qRl9kYWF6R0hrS3VKRENPWlM3dTlSeG11Vkhm?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Claudeで暗号解読手法開発 禁止 - Yahoo!ニュース</span>
+            <span class="src">Yahoo!ニュース</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DZGtRbGtFQ1FWMFZUYzdsN3VyRVhJeUZPQUFLMGs5a3dGU2xuZ29JREhUVkV4ZTVWNDZLZUZmWHRZOU12ZC1tNG1uWVM5WS1UZ3c?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claudeを使った「暗号解読手法の開発」を禁止 - CNET Japan</span>
+            <span class="src">CNET Japan</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE43RkVWbUVZR1VzX3BnTjkyRHFMakFpNXo0UTloX3FtellzRGE2UTM0dGs4YmJpZHRmek01OTZyUzVsNmd0cklVV3hMbjl3eWlEbi1z?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">「Claude」、アーティファクトの再利用を促す一元的な「ハブ」を提供 - ZDNET Japan</span>
+            <span class="src">ZDNET Japan</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE0yN0tDM1JkU3BYa2U3TWNHX25WSFVaVzE3WDRZUUhsUlE3elpkYlYxUWxYSlptV0p2elF6VDN1N0xjSjRXclBjU2VNYk9EdnpQVVNpV3RQazV2bWtQNmxOYk9rT0tfZ0VzVkE?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Claude、公開の望遠鏡データから5時間足らずで準惑星の候補を発見 - BRIDGE（ブリッジ）</span>
+            <span class="src">BRIDGE（ブリッジ）</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1qYzBxa202V1RJcWhkcE8tQ2RidVlfbkFySG0xTVQyM3AwUUNpNnZpZWQ5YzJXRUxaXy10TTZzaE1OSG1sTzZJRFJhNS1QRUcwR3E2dDJJZUxlR3hnOGlQUFlXdmdjMnJxV2xHdG5B?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AnthropicがClaudeによる暗号解読を利用規約で禁止 — 自社モデルがECCの弱点を発見したと報告された直後の措置 - ai.freelance-job.com</span>
+            <span class="src">ai.freelance-job.com</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQa0huSlltQ09VOGZtX1pLdjFITXl5WWV6RXEtX1FTem9meUtmR1pyX0FyU05fazVnMjN3dlJFc1ZndEd5SzRlM0poTVQwaFVETnU1cG1NUnp5OWRQR3FNaUdITVY1V3VrSE8wUy1STHpzSGVTazJSRC1iYm9qZGtIZFhwQ3hGTjRfbVhxS2ktMnRSa1lLRFdqLVRNcw?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、ClaudeのMicrosoft 365書き込みツールをデフォルトで有効化開始 - Unite.AI</span>
+            <span class="src">Unite.AI</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZMGZHLUFHZFJXeWlXa1d2SHRmdG9KNmhwOFlMMWxlQUY1WGE2TEpNWjhtU1RlNEFLRERKNVVBRnVJaTVGRUpORGx6RkVBcDk5VWwyeTNSYjhERk8wZDJES0pTZXlfN3FYb2VDclZB?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AnthropicがClaudeに制限を設定、Webの暗号を破らせないために - Korben</span>
+            <span class="src">Korben</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE00bHl5ZURXcVVQTmFqYUhwa216QWYyZzVDZjN1eUJaTnBOT1VmWWZiNll2ZENyVkZ4ZmhjLXZyZGhINEo4d3cwb19NS1FuMVdEbGx3T1lOaWF3b3VDTF9FTVpvUzczdlk3MFZqVlRiXzQ4QQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題 - ITmedia</span>
+            <span class="src">ITmedia</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPRDg3ZjZpV3dKQlNMdUlOZzNNdmlhMnk0eXMwNnk4NnlFSDdTTXVRMGl4Y05xSHpHTVJubzNrQUhRMGo5b00xNlZOQmliVmtROXN6d0hvWTBzWmdiWWhkNGJNeVBEODR4dUVwSnVVZHNlMFVVUF93SmMwYnBGOVlqUjRiMGRGTlVWTTFIVjlR?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claudeを使った「暗号解読手法の開発」を禁止 (CNET Japan) - Yahoo!ニュース</span>
+            <span class="src">Yahoo!ニュース</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNWVVGZl9GeW80a2E4dXFHbkJJMUNTdzZWdURNYUJKQ3dtc0tfOHZvQVJzSU1kWXUyM0RHcC1XYVRyWFFhVlhiblo4MU41WTY1cFgzaDJhWVZWa2FYNVVnT3l6YTN4Q2JjdVZBdHkxbVo3d3VJd1lCbm9aX3RjclYzaGxzaHhrQndVWHBIN2Jubmp6QXhpUVlFMg?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claude EnterpriseにMicrosoft Purviewのラベルによるブロック機能を追加 - Unite.AI</span>
+            <span class="src">Unite.AI</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNREU1TGdsUHRQVGhBS2JwbTVXZmViV2lTdG1wR3BJVUVlWWRGS3JDcWdnODc5VjBjUUE1a0MtaDlBbU5VeFpEN3RiR19ZaFpsLUJOYUNBTmtFeFdDOFJTWmxIOHVkLXJJRlFKZDFzS0hUVHJfRjdpMWdzekFSZlptQl9wZnNNb2ZIYTcxOHBlUlBsS1pRSzZJ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、共有アーティファクトを再利用できる「Claude Explore」のベータ版を公開 - Unite.AI</span>
+            <span class="src">Unite.AI</span>
+          </a>
+        </li>
+        </ul>
+      </section>
+  </main>
+
+  <footer>
+    <span>自動生成 · GitHub Actions</span>
+    <a href="archive/">過去ログ</a>
+  </footer>
+</div>
+</body>
+</html>
