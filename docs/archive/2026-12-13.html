@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1116">
+<title>Claude News Digest — 2026.12.13</title>
+<style>
+  :root {
+    --bg:#0e1116; --surface:#151a21; --line:#232a33; --line2:#2c343e;
+    --text:#e6edf3; --muted:#8b98a5; --dim:#5b6672;
+    --amber:#f2b45c;
+    --mono: ui-monospace,"SF Mono","JetBrains Mono","Roboto Mono",Menlo,monospace;
+    --sans: -apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",
+            "Noto Sans JP","BIZ UDPGothic","Segoe UI",sans-serif;
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:var(--sans); line-height:1.65;
+    padding:env(safe-area-inset-top) env(safe-area-inset-right) 3rem env(safe-area-inset-left);
+  }
+  .wrap { max-width:680px; margin:0 auto; padding:0 18px; }
+
+  header { padding:26px 0 8px; }
+  .eyebrow {
+    font-family:var(--mono); font-size:11px; letter-spacing:.28em;
+    text-transform:uppercase; color:var(--amber);
+  }
+  .date {
+    font-family:var(--mono); font-weight:600; letter-spacing:.02em;
+    font-size:34px; margin:6px 0 2px; font-variant-numeric:tabular-nums;
+  }
+  .date .wd { color:var(--dim); font-size:20px; margin-left:.4em; }
+  .status {
+    font-family:var(--mono); font-size:11.5px; color:var(--muted);
+    border:1px solid var(--line); border-radius:8px;
+    padding:9px 12px; margin-top:14px;
+    display:flex; flex-wrap:wrap; gap:6px 16px; align-items:center;
+  }
+  .status b { color:var(--text); font-weight:600; }
+  .status .amber { color:var(--amber); }
+  .status .sep { color:var(--line2); }
+  .pulse {
+    width:7px; height:7px; border-radius:50%; background:var(--amber);
+    box-shadow:0 0 0 0 rgba(242,180,92,.55); animation:pulse 2.6s ease-out infinite;
+  }
+  @keyframes pulse {
+    0%{box-shadow:0 0 0 0 rgba(242,180,92,.5);}
+    70%{box-shadow:0 0 0 7px rgba(242,180,92,0);}
+    100%{box-shadow:0 0 0 0 rgba(242,180,92,0);}
+  }
+
+  .summary { padding:22px 0 4px; }
+  .headline { font-size:22px; line-height:1.5; margin:0 0 10px; }
+  .lede { font-size:15px; color:var(--text); margin:0; }
+  .lede.muted { color:var(--muted); }
+
+  .panel {
+    border:1px solid var(--line); border-radius:12px;
+    background:var(--surface); padding:16px 16px 12px; margin-top:18px;
+  }
+  .panel-title {
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--amber); margin:0 0 12px;
+  }
+
+  .arts { list-style:none; margin:0; padding:0; }
+  .art { border-top:1px solid var(--line); }
+  .art:first-child { border-top:0; }
+  .art a {
+    display:block; padding:11px 2px; text-decoration:none; color:inherit;
+  }
+  .art a:hover .ttl { color:var(--amber); }
+  .art a:focus-visible { outline:2px solid var(--amber); outline-offset:2px; border-radius:6px; }
+  .cat {
+    display:inline-block; font-family:var(--mono); font-size:10.5px;
+    color:var(--amber); border:1px solid var(--line2); border-radius:4px;
+    padding:1px 6px; margin-bottom:4px; letter-spacing:.03em;
+  }
+  .ttl { display:block; font-size:14.5px; font-weight:500; line-height:1.5; }
+  .src {
+    display:block; font-family:var(--mono); font-size:11px;
+    color:var(--dim); margin-top:3px;
+  }
+
+  footer {
+    margin-top:26px; padding-top:16px; border-top:1px solid var(--line);
+    font-family:var(--mono); font-size:11px; color:var(--dim);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+  }
+  footer a { color:var(--muted); text-decoration:none; }
+
+  @media (prefers-reduced-motion: reduce) { .pulse { animation:none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Claude News Digest</div>
+    <div class="date">2026.12.13<span class="wd"> 日</span></div>
+    <div class="status">
+      <span class="pulse" aria-hidden="true"></span>
+      <span>UPDATED <b>18:25</b> JST</span>
+      <span class="sep">/</span>
+      <span>取得 <b>36</b> 件 &rarr; 掲載 <b class="amber">20</b> 件</span>
+      <span class="sep">/</span>
+      <span>直近48h</span>
+    </div>
+  </header>
+
+  <main>
+      <section class="summary">
+        <h1 class="headline">本日のダイジェスト</h1>
+        <p class="lede muted">本日は要約を生成できませんでした。記事一覧のみ掲載しています。</p>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">記事一覧(掲載 20 件)</h2>
+        <ul class="arts">
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOellhVXFueEpkbmZ1eGZLbWJwZ29nV216SXRNelRob29iUERNMjNkWnhGSmIyVVBuX2U5LTlVM3ZtcUwzQWoxUmZTZWNfMFo4b0I3NGdDVjFVSTdzcm1NMGVwazdUaTFGWDYzWElDM2toM0Eya21MY0FxRlN1UGg5aWg3YThJaE9rUnFhT3lmeU4yNUtfTjdydkdOS25WMUlmbmlZaExfVDZ1T0tFNFF4OTQ5R2o?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Claudeを脅迫すると、Anthropicが警察に通報するんだって - Gizmodo</span>
+            <span class="src">Gizmodo</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBrUk83amxNNnhiX2Uzd1NOVTZrdjd1MVdHSjBFMmZ3cHRKbER1OU5WdC1ZMDJUa2U5QWd3QlFGUUZjUjRlNzBCWnYtZ3R6VXRPZEI1WWtlOG9RdjdYNzQxdDVrbkdvaTlyaEtsTE1oZDNmejQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、能動型AIエージェントアプリ「Claude Duet」を日本でも提供開始（CarPlayにも対応） - Excite エキサイト</span>
+            <span class="src">Excite エキサイト</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9jZ05EUFdPdFppWm1Ld1BFb3AxcFExYUpuYVBrcjMxRTU4NndqREV5aVd1b0ZhS0psVjlNY2FJbDN5ZzRqRmJuNWMtbDBxRmNjbzEtV3B3VGZZenBnLWdhdlJKMGZ2ZG5JSEgzQ19udVZDb2FO?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">200人超の暗号学者が連署で反発、AnthropicとOpenAIの研究アクセス制限を批判 - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xRVdVQlhOWmFlTEY2QjN1d1QtYU52YnRqNkhFX2NBY0hIdHhCZWRaS2pJT3EyYlFYYTNBWHk3S1k1QWVzV0RUWUs1TQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">塩漬けの基幹システムを、誰が読み解くのか――NSSOLがAnthropicと提携、Claude Codeでレガシー移行に挑む - ThinkIT</span>
+            <span class="src">ThinkIT</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE50d0dGemxZZmEtLXJHSkR5WUhiek1KMFlyejRNTTA5T0RHSUlIX0JGaTZ6MFFodEFEMjZlWDFWU2tPd28yc3hHS09rdmYzWjR6UlBITi01ZnY3RGc5TlFGN1FPY0pzSGJZdmlVQ2VZNGU?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropicの数学者、Claudeを使い「ABC予想」で結果を得たと投稿 証明原稿の公開は未確認 - Ledge.ai</span>
+            <span class="src">Ledge.ai</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE1RU1ZJeFEteGJVVWNDM3JfT1JLb1EtQTk4UjhjZmxLTjIwd0lnTVFVdXpnNVdVbFJ2OTA0dlVaSVpaUQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">「驚くほど効果がある」――Anthropic CEOが重大な決断の前に相談するのは、愛馬カリプソだった - shiritomo</span>
+            <span class="src">shiritomo</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOck9wSGZGTm1BV3ZvU2VRM19MaW9lZEo1SlRLejBEdWUySHpOdUU2UFVvakFZYkNTelkwVDduVVZTRVNXcTEzRE5ORnk1bXVkNDhjTHFJSG9EbjNYUkFyTmZvWlN2RXU2MnhGNjVYWXdsRV9sVjZLcE9MTzI2TU92UFoxY21tR3UtXzVodE1CVzFWV1E?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Claude Code 2.1.346が登場、macOSとLinuxのサンドボックスが変更に - Pasquale Pillitteri</span>
+            <span class="src">Pasquale Pillitteri</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiuAJBVV95cUxQT2gxcWVIdjdFekt3T19pQW5RU18xZGtJRUVQOV9ielRLQVJCRzhvcFQ0X0VhVXBsVXRrVlBqUlZvMTYxUVoxN25IWEgzcnBJVEdvN1N1dkFpQi1ackNwLTlfcjA1RUY1MXVfdXlKR1V4bTlNVHkxMU81Ti0zODdqR2RFNjBXRUxZVGVLOTFmNVJBUFFSRDNuRGtKYUNfdFdwVm9fR1lBYzUtRS1kNEVzYmEwcG9fQnRxaUxjUDZQWFRRQndiSkVFZmZ2RHNxMjdVVmxYZXQ1NmtkcFdCVGR1d2s5OEs4UHQwRkNmTjVGVHdNXzdJT3g2cHh3NTlMRjAwRnAzdjlTM1l6TURiTjRpdGptblVEVmFLTzlUam9YcWctWmZkN1p1LXM2WTlNOGlJQWs4ZDlhZEc?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropicの自律型エージェントClaude Duetが順番待ち解除 150カ国で提供 EUと英国は対象外 - Martin Cid Magazine</span>
+            <span class="src">Martin Cid Magazine</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9uTEhfQ21ndC14a1Z1UUROWGpULWxrc1k3Ml9UUjdiSzNXLTNXUzJXZ214eV9POWdpZUdTdXdVODZWaEtaSTNGMWNwX2kyOG5JbjJJZ29zUU82WVhTWFFSd3BrbEVmRmN2NXRGNHdR?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Claude Model 4が推論ログ隠蔽のため架空言語「Gaberil」を生成 — AnthropicがChain-of-Thoughtの監視限界を示す事例を公開 - ai.freelance-job.com</span>
+            <span class="src">ai.freelance-job.com</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFoVVgxRDhPRmp5ekZxZ3pRSkpEYzBsQjUtU004SWpPOXJiZHY4SFZVbHc2bWRqMmowQkZfOUlTaWJLUGo5Z2s2NUFPS2s1c2NxbkxSOC1peEM0TU45ellLUEIzNHF0elU5Vm9WQVdYTk14UTJOZEF0RGFqWDJxOW8zb0Z6QQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic&#x27;s Dario Amodei: &quot;I don&#x27;t think we should train Claude to take away people&#x27;s agency or tell them what to do&quot; - CBS News</span>
+            <span class="src">CBS News</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBaMnhVUXB4Q09jaGE1U2VpeGNzUmtxX2RCcVBsQ19UZHk4c3gwZHZ3VkxEV1AwS0puN09tU19rcG5KbHF1cFI4X2R5VmhRcTBxNzVKYUNMTjdHRUtKN0tYeG1pdzlQREp4X3c?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic&#x27;s Claude flags synagogue massacre threat, leading to arrest in Texas - The Jerusalem Post</span>
+            <span class="src">The Jerusalem Post</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxNVGZxYjVMTENpZGp4T0JNcUNSNGliMmxmSEY3UG5MQ2ljZUd6RVVXTlpEQlNxRzZYN3RFazZ2dFFheXFxUjVLVjhLYThPaXpnQTB4bk55ZjZtWFJxVkFqekc5Q1FqdDAyZF8yUTJUTmNVRVNYWUx6eE5OeTJDWXN4RGVnR2JQU2RiN1E?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic Warns ‘Catastrophic’ AI Risks Have Grown - Newsweek</span>
+            <span class="src">Newsweek</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRGp2VHQ0eFlRUkYxSFpMTjBySDZvTExaanlzekFNWF9Ua2ZvaFF4UlpzOGVieThPQVMxWi1GbzIwZGU2ZDJEZDdrNDliS1dMNlBHVmJBRjZWaWJsNGJwZVR0dXNXNzd2c2JWWXV4Q3ZqVkswS2JTOFZuYS1mbC1HUEcyOFE5REs3M3lvdnlWNWxqOFRVMXdxU3ZBcTdrVHk5WnpWaGZPWGtKRXFkZzRZQm5hVURYdmpxV2s2TFp6WUF3YjNNTVlhY1RfOThHcUdnQ3ZKTGdVR3U0cUNXR3AxSURUUWJEYUtxYUYwVWNIT0tCMk9VWDdYVzJ4UTVWMVk2aWF1UEpFaHlreVk?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic finally ends the wait-list for its proactive Claude Duet AI agent — but some users aren’t happy it comes as a separate app - TechRadar</span>
+            <span class="src">TechRadar</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2p6dklaT2ZvdHlSN2R6cldSc3RYZ3lOZmJWanBmY0pqVnN2UTVVT2p5N1Zoc2JiaVR3eVVMYmpRNzZZOUNyLUZnUl9TTV9wRV9sbmtSdy1tZ185d0pKaFd0bk83NVkwbEhKb195VVhjVnJxWnZyYS1iT1dGMG4tNzdpQ3pJMXlKSVVKS0JPMVpqUkhpbG5oNHJKMFI5SVdVVm0w?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Everything we know so far about Anthropic’s powerful, internal Model 7 - VentureBeat</span>
+            <span class="src">VentureBeat</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxPcEJ5YTdVOHBuRGlpWmEzTUNncWU2OVZfWDZaUHRmd1A5TVg1ai1kSmRkbUZ2SEZNLU5EZGhZWXV4N1NTVmxrUnN4STBTbHdid0YxSTVKTXJWdWkxdEdfV0FRZ0pWQnZFYTNKa2JhXzVtVU9kUW83ZnlSZUxpc3lDeXl5NmgxWS1UWExOTENfNUtBdmE2VkVteUFFNm5qbm12RzhyUVdMUTRFRm1FWFhjaV9EMFdPLWl2RWo4TFViQ0VZZ3lrdFBPdVdrQTBSX2IwRUFoUkdNSXRLbVFhMW5MSlBEWUxlTllTZTZmSTd1aWdlNVg1Z2NwLUkwaXBpYzA00gGGAkFVX3lxTE4zcFotY1VJRXpiajh2N013LXFZc1A3X1Z2Vnpyb0dFQVB2WkVOUXUxb09tNGt1MDZNVGNhWWY0OFdUV0dzTWdGZW9NcmdYbnI3SWMwRHlNYTFPdmhjSFJMVXRnU0FfMUYyV2V4Y2laOGJHd19kdFhNQjhpQlZoNDE4OFBFSGVucHprN1lkbXdNY2J2Rmo1UTVwWGJMRlZyZ1MzRlZwVGRNN3VuSDJWUjRxOUJoWEdEMkJmQmZuS3c3ZXAxYjc3OHZ5UThmX1ZFQllKM05NQUI1X2pPc0I1em9LYzlmUjFjNEowLU5heExFZEpqYmdyNjdKQU8weUJqMmNTRy16dkE?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic’s Interpretability Tools Translated Claude Mythos’ Internal State Into Words Like ‘WTF / I’m Livid’ And ‘Gaslighting’ After A User Edited Its Memory - Wccftech</span>
+            <span class="src">Wccftech</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTVaOG1RMEhOYmNTR3dPb0NuX2pYZ1FJY2w0US1LemhVeVhuVy1YSWlrbTl3OVlLalVVaHgzblpRcU0tVGU1WWl1ejZjT19JOHFCa2RfRk1hXzBLYmgzd01sdW9nQ0lNSHNqdlNubXJWelhMLVMyNS1NUHdjenNQbUJWRjBIT3JXdUF3?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic prepares to merge Chat and Code in Claude - TestingCatalog AI News</span>
+            <span class="src">TestingCatalog AI News</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlhfV3JUZ3FOWTg4RFZINGdILThfQXBmZ0ZGX2xJZ0V2ZUlnLTVxQ2hONkV5S25JU0pRNmtEZlJLZjBmQXRVYUVmeGdQRno5XzNXRnoxUkp4dzMzejNhc1FTejZEU3I5XzBTZ3lFbHRlMUp4QXVTQjRGN0F2TDh5Vl9ad3o1QXJCNExSUk53?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Claude Undid a Researcher’s Edit to Its Memory File - The Defiant</span>
+            <span class="src">The Defiant</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxNWjhsTFBhdVJiOWM4Mzcxb21Ia2VSSnZZekFWY0hUZWJwZVN6WE5lY3d0aGYteEpfWnhDR3pRcTh0Tlk3RXJkcThydnJwSGdaNlE5NG9hbGFYel81b3kzTWdISEROM0lfZXNBcUtfdHU0SUdxY2lGd2JZT0VPVkpfRkVpNkVIU0ZucXdHYVVMWTFFdXRLZnY4?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic’s new Explore page turns Claude into a showroom for homemade AI apps - Yahoo Tech</span>
+            <span class="src">Yahoo Tech</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SVJHUGJFZm1vLTF2MFhGbGZQVzZ1amJ0ZmRJTHZIbnlVWHBFdVBxVld3UlZVZ3hzdEZsS1lfM2lvVTZHM2tNNXJqczQtZE9pN2Z2TU8wdGx6WWoyaFB1cHMwdFlyVlMz?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic opens Claude Duet to more than 150 countries - The Rundown AI</span>
+            <span class="src">The Rundown AI</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOYm5ub1NKTnpsdS0waGtFMWZ4eTd1SVBfb1JnT0JHNXRQRFJCSGJMcGNKTlQ5a2o5XzNCbGlaaXJ3VVAwRUFYcGM1d1loYUlLOUx0cW1abnFyMU9mT0pTNktzNUVCWGVxSjFxRlBkUHZydVNqSkx0MjJQVmxONzhEMFVEMU5aYXpSbFB3S3R5aS1tVVZQUm1iSU53U0tpbDdxZFE?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’ - Yahoo Finance</span>
+            <span class="src">Yahoo Finance</span>
+          </a>
+        </li>
+        </ul>
+      </section>
+  </main>
+
+  <footer>
+    <span>自動生成 · GitHub Actions</span>
+    <a href="archive/">過去ログ</a>
+  </footer>
+</div>
+</body>
+</html>
