@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1116">
+<title>Claude News Digest — 2026.12.16</title>
+<style>
+  :root {
+    --bg:#0e1116; --surface:#151a21; --line:#232a33; --line2:#2c343e;
+    --text:#e6edf3; --muted:#8b98a5; --dim:#5b6672;
+    --amber:#f2b45c;
+    --mono: ui-monospace,"SF Mono","JetBrains Mono","Roboto Mono",Menlo,monospace;
+    --sans: -apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",
+            "Noto Sans JP","BIZ UDPGothic","Segoe UI",sans-serif;
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:var(--sans); line-height:1.65;
+    padding:env(safe-area-inset-top) env(safe-area-inset-right) 3rem env(safe-area-inset-left);
+  }
+  .wrap { max-width:680px; margin:0 auto; padding:0 18px; }
+
+  header { padding:26px 0 8px; }
+  .eyebrow {
+    font-family:var(--mono); font-size:11px; letter-spacing:.28em;
+    text-transform:uppercase; color:var(--amber);
+  }
+  .date {
+    font-family:var(--mono); font-weight:600; letter-spacing:.02em;
+    font-size:34px; margin:6px 0 2px; font-variant-numeric:tabular-nums;
+  }
+  .date .wd { color:var(--dim); font-size:20px; margin-left:.4em; }
+  .status {
+    font-family:var(--mono); font-size:11.5px; color:var(--muted);
+    border:1px solid var(--line); border-radius:8px;
+    padding:9px 12px; margin-top:14px;
+    display:flex; flex-wrap:wrap; gap:6px 16px; align-items:center;
+  }
+  .status b { color:var(--text); font-weight:600; }
+  .status .amber { color:var(--amber); }
+  .status .sep { color:var(--line2); }
+  .pulse {
+    width:7px; height:7px; border-radius:50%; background:var(--amber);
+    box-shadow:0 0 0 0 rgba(242,180,92,.55); animation:pulse 2.6s ease-out infinite;
+  }
+  @keyframes pulse {
+    0%{box-shadow:0 0 0 0 rgba(242,180,92,.5);}
+    70%{box-shadow:0 0 0 7px rgba(242,180,92,0);}
+    100%{box-shadow:0 0 0 0 rgba(242,180,92,0);}
+  }
+
+  .summary { padding:22px 0 4px; }
+  .headline { font-size:22px; line-height:1.5; margin:0 0 10px; }
+  .lede { font-size:15px; color:var(--text); margin:0; }
+  .lede.muted { color:var(--muted); }
+
+  .panel {
+    border:1px solid var(--line); border-radius:12px;
+    background:var(--surface); padding:16px 16px 12px; margin-top:18px;
+  }
+  .panel-title {
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--amber); margin:0 0 12px;
+  }
+
+  .arts { list-style:none; margin:0; padding:0; }
+  .art { border-top:1px solid var(--line); }
+  .art:first-child { border-top:0; }
+  .art a {
+    display:block; padding:11px 2px; text-decoration:none; color:inherit;
+  }
+  .art a:hover .ttl { color:var(--amber); }
+  .art a:focus-visible { outline:2px solid var(--amber); outline-offset:2px; border-radius:6px; }
+  .cat {
+    display:inline-block; font-family:var(--mono); font-size:10.5px;
+    color:var(--amber); border:1px solid var(--line2); border-radius:4px;
+    padding:1px 6px; margin-bottom:4px; letter-spacing:.03em;
+  }
+  .ttl { display:block; font-size:14.5px; font-weight:500; line-height:1.5; }
+  .src {
+    display:block; font-family:var(--mono); font-size:11px;
+    color:var(--dim); margin-top:3px;
+  }
+
+  footer {
+    margin-top:26px; padding-top:16px; border-top:1px solid var(--line);
+    font-family:var(--mono); font-size:11px; color:var(--dim);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+  }
+  footer a { color:var(--muted); text-decoration:none; }
+
+  @media (prefers-reduced-motion: reduce) { .pulse { animation:none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Claude News Digest</div>
+    <div class="date">2026.12.16<span class="wd"> 水</span></div>
+    <div class="status">
+      <span class="pulse" aria-hidden="true"></span>
+      <span>UPDATED <b>00:55</b> JST</span>
+      <span class="sep">/</span>
+      <span>取得 <b>96</b> 件 &rarr; 掲載 <b class="amber">20</b> 件</span>
+      <span class="sep">/</span>
+      <span>直近48h</span>
+    </div>
+  </header>
+
+  <main>
+      <section class="summary">
+        <h1 class="headline">本日のダイジェスト</h1>
+        <p class="lede muted">本日は要約を生成できませんでした。記事一覧のみ掲載しています。</p>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">記事一覧(掲載 20 件)</h2>
+        <ul class="arts">
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NU19yenl5TFFESGlOSnNLT0pCSEVJMmhqMlZDMkxQUWY0WjUzcVlER2UxU1J0YkxkM0h0THpWSVU1S0ZPcWdwU2RZN3Zna2k1SEpCTVVhNWdKVFdJdUE?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">スマホのウィジェットを作れる機能がClaudeに追加される - GIGAZINE</span>
+            <span class="src">GIGAZINE</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE00bHdpOTcwRGZoVGlvcWRndHVIWVJZWFVoWW9iR016eU5HdTFKRXhLemR1UGhFVHlwWGJvNHFxZW9VSEU2N2p6TDlxUExTOTJPbHlQYTJ0Zmp0Ny1fdDdpVUtpUVJOemNlZkE?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」 - ITmedia</span>
+            <span class="src">ITmedia</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IcHFjUzdXdHl3UDRScXlWSWM3M094MHQ1cHBUSGtuRmZWRlBiRUMtMGdmRW9mMlJEd2IzdFF1bHhXXzN6cmw2cnIzNEhsLU4yQkE?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">「Claude」を円建てで--Anthropic、NECなど5社を通じて販売 現時点ではAPI限定 - CNET Japan</span>
+            <span class="src">CNET Japan</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1LZFZObng2anZNZVRidm52dDVrSzZsUGVUVERRLU5EVG9NWGIzYzBmU3R4Uk94cjUtUXNRWlE5cU5ZRFdFRlJWekhncF9oV0NCMzJmMnFwdDNJMmRKZjF4bm9tcGtoVHlQRnFjaWdta2xseldyUEFncl9rTTVzUUU?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、秘書エージェント「Claude Duet」を正式提供 ～日本を含む150以上の国・地域で（窓の杜） - Yahoo!ニュース</span>
+            <span class="src">Yahoo!ニュース</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5GaFowUmxLeUMwWTYxaUpwUnhsa1hQVWx1dWlqTW4taFNuZTREWFItOUZHOHJiWnBpSzd2cmRGLTNSOUh5SFhvVnF6TFlERVJYOFdXakFJb2RWcnR1dkdOMFNoa0xNSFhFdVFR?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AnthropicのAI倫理研究でClaudeが生成した独自言語「Gaberil」を言語専門家が解読 - GIGAZINE</span>
+            <span class="src">GIGAZINE</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9QcTdhSU5laGU3WGxUSkp6dHhYR0hXbWxsTEE1cERHdjZwUDdodVprRUF0QldNaGpWSnVMeFJGem5JMzRleW9zUFlocXFteEdTV2Fuc2F5YXJDU1k0OGJ1cFNCdVZMeE5yR1k5QWF1aG9SNjk3?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AnthropicのClaude Code、MetabaseにMCPサーバー経由で接続可能に データ分析でターミナル設定不要 - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xbmtIWXJ5TDZqUld6eXJoWXVxX0ZTbmV0TXBpRGpPMnZPT2cxeVhSVlBkU2V0Z1RxWVJJZmoxVW13YlFYM1pLcjlNUTNpSkVuX051dGZ2MHF6MklY?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claudeに頼んでスマホのホーム画面用ウィジェットを作れる機能をベータ提供 - BRIDGE（ブリッジ）</span>
+            <span class="src">BRIDGE（ブリッジ）</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMUnpMTVh5eHMtUl9sQ0I5UXhtbVc2cnBHOXRYenl0bUNYS0M4MWhZUXhQRTF3MjU2WGhSYWFVMlQyMHRuTzJJNjA5ZHJ5VE8wbVhKTURmSUxYRjk3TlB6NEI2X2o?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Claudeをパートナー企業から日本円で導入可能に アンソロピック新プログラム - Impress Watch</span>
+            <span class="src">Impress Watch</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpQ2VaYlBuNmVfem5ZbGhmMkJXYjdfMGFPX1dJNUx3YWFBV2pZd2VpN2xZNUwxeHFpT3k5Z3JnX1BSSVFER29HZTJEanJ6anVPOTZOOTI1OEExa1kt?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">野村総合研究所、Claude Partner Networkの正規リセラープログラムに新たに参加 - Nomura Research Institute (NRI)</span>
+            <span class="src">Nomura Research Institute (NRI)</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQUElwRXRHQ3pyZXdkWUFiU1doVTJXOVA4UTJpRVZ4NWNxc2VQOTdTeEhwMm96Z1VQVUd1V3FGOFBhRXNJQmNLcHh1OTQzZzRTSnhPV18ySEhhQzZzdVJ2X3JsczNpeGZkSVlyX2tpOUJ4TXRoRzRaaE02ZEtlMmVJSTljU1Nlb254c1lDeg?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、大規模なClaudeエージェントチームで研究が加速すると判明 - Unite.AI</span>
+            <span class="src">Unite.AI</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9TdUJSeV9DT3pmLW1LcnZyX0xrQVNJdkU2ZEo1NlBXdVFNY3Y1aWNlMkhsWTRGT1pvVnpFa1hrcW1HSmlKd0o5cVBXcFgzTzNqQWNuX1VPVEdoWlNiZGRfSnZLci0ybnZYcWM2d3JZRmg2aEp4?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AnthropicのClaude販売網、韓国・日本で初稼働…サムスンSDSなど4社が公式リセラーに参画 - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1FaEx5RUhueDA0WXBBQTBpeEpzNHFtMzRQRkd4U3ZIVFJjb3hkZ3lKOWtTVjM0QUxFRmtQQWhiX2RnYTJoMlNZYmNHMDJ1c1Q5MEgzRWYzakd4U0pJQWRzM0JXTnJGWm1QMkgyVlVmRUdXUU5LeXhrdUVQLUVFNWs?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Claude利用者49万人が望むこと--「値下げ」を上回った要望とは Anthropic調査 - Yahoo!ニュース</span>
+            <span class="src">Yahoo!ニュース</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFA3ZWRYdjhhbXpla3JTSnVXRUhMaHNCQXI1QVdRTmpaVTI2VkY0U1k4SGw3QktIczZxODU4cXdRVThpNDhEYllCcUsyb3lUSkpzdTdQYlhHbVpESF94NlV2MlBiZVlMTk82Z19hdU9JSWw?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropicが「Claude」による暗号解読を禁止 “PQC”への移行を急ぐべき理由 - TechTargetジャパン</span>
+            <span class="src">TechTargetジャパン</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBzc0pFalpSVmlDSnNhbjBZOUwwWU1UMWxQakNIZ1BfVERlM0lONjZ0aFB2ajM4VVpJTUxSV3EzOUhlNW40bGhVRlRUZHV2cEgxY1BZeG9hRXRsY19abzFfd01KY3B2SXNhcXRPaUtCNTBORGR6?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claudeユーザーがスマートフォンのホーム画面ウィジェットを自作できるように - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE9DUF9maFNwY2NCc0tsaXNCRzlfbmxnUUFya2NBZkxXaDgxaDBEWGVLOFJ5OF9Zbm1QQTNyMzJLSjlnZ1VGWDJVTEh6eVNnUGFiNTVTUFlBX01LWjloUlRiU2tnaVJ2VFRBYk4za25CaEtWMl95?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic経済指数：AIで上位層の生産性が6ポイント加速、恩恵は賃金に届かず - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5OXMtbkt0Vjg5R1dhMURJcDdSQ3dUXzFYYm91d1l1QnhwVVotN05DUldkLVBGU2R1LXM5ZnM5NDIxTFp4R1BlUTl6aU0tN1hBOWc?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Claudeで「スマホのウィジェット」を自作できる新機能 iPhoneとAndroidに対応 - CNET Japan</span>
+            <span class="src">CNET Japan</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQajhDdGF5SnFYdUczNGFEWWRVeWtZMHF4RE1xdDlDbk9VZzFPUGN2MWJlV21qSmhJOW8wMzBzellxVXh3UC1iLUdSYmtraDM5RDJfbGZyOG1xa0szdEh2a1laTG5VMzFCeWpsa1ZWS18teHpEWlczelhoNnUzMVhpcWR2X09oaGNUcmh6bA?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claudeで作成するホーム画面ウィジェットのベータ版を公開 - Unite.AI</span>
+            <span class="src">Unite.AI</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcDdmNWdQT19EWWgyWHhELUxQTnlFR3I5RzV4Y2l2YmJRRnY4S0Z2TkJ5Z3JqSWxsWU9GbVMxSmR2YWNMaHFtRjNEeGplV3J3c3dxd3NEeUdZVC1JM1pmWHpWR1RqZklkQ0FHcHBDVHE0LVJjb21sMGRDN2pTMjQ2UXctUTB2VHFtYlFTMGkyT2RHN3RaaDM5cHIwZFJuZXExTi1wM1pwa19hQQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claudeでホーム画面ウィジェット生成機能をベータ公開 - 디지털투데이</span>
+            <span class="src">디지털투데이</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0JJSlJUUmxpZjdhSjF0T21hUjlWWkk3RjRXN3RuRWhSM25Pd2x4ZUozT1VMZnJwbHloNG1UVXloTXptOUM0bUpaVElxdW5BcUJqTUdqNEtJWVlpcGZuSHpzSlpTYTJLNlpkaEx4SW1uVGlwLTBHX2MzbEJLSDBpVWJwbTZBYUxsZkM0eUZsQVlTa3h2Snc?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claude Enterprise向けモデルルーター「Auto」のベータ版を提供開始 - Unite.AI</span>
+            <span class="src">Unite.AI</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPRXZ3UmlCekNJeUFhbWQ0Y1hMVUVpdXY3YjRsYnRWYmpfSXhKVTl3cHc4N0p6RGQyOVNOYzBsSkNQbGJ5WjlYVE8zV3U5OF9McjNZdVB4U0lRTzJyVlE4cXNTcG5wYUpFQTZ3R3VKTzd6MEhwNkZLRTBjVmZGaEd2UXJyLXZiSTRqQ0phTw?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、経済指標のデータを毎月公開へ - Unite.AI</span>
+            <span class="src">Unite.AI</span>
+          </a>
+        </li>
+        </ul>
+      </section>
+  </main>
+
+  <footer>
+    <span>自動生成 · GitHub Actions</span>
+    <a href="archive/">過去ログ</a>
+  </footer>
+</div>
+</body>
+</html>
