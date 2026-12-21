@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1116">
+<title>Claude News Digest — 2026.12.21</title>
+<style>
+  :root {
+    --bg:#0e1116; --surface:#151a21; --line:#232a33; --line2:#2c343e;
+    --text:#e6edf3; --muted:#8b98a5; --dim:#5b6672;
+    --amber:#f2b45c;
+    --mono: ui-monospace,"SF Mono","JetBrains Mono","Roboto Mono",Menlo,monospace;
+    --sans: -apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",
+            "Noto Sans JP","BIZ UDPGothic","Segoe UI",sans-serif;
+  }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:var(--sans); line-height:1.65;
+    padding:env(safe-area-inset-top) env(safe-area-inset-right) 3rem env(safe-area-inset-left);
+  }
+  .wrap { max-width:680px; margin:0 auto; padding:0 18px; }
+
+  header { padding:26px 0 8px; }
+  .eyebrow {
+    font-family:var(--mono); font-size:11px; letter-spacing:.28em;
+    text-transform:uppercase; color:var(--amber);
+  }
+  .date {
+    font-family:var(--mono); font-weight:600; letter-spacing:.02em;
+    font-size:34px; margin:6px 0 2px; font-variant-numeric:tabular-nums;
+  }
+  .date .wd { color:var(--dim); font-size:20px; margin-left:.4em; }
+  .status {
+    font-family:var(--mono); font-size:11.5px; color:var(--muted);
+    border:1px solid var(--line); border-radius:8px;
+    padding:9px 12px; margin-top:14px;
+    display:flex; flex-wrap:wrap; gap:6px 16px; align-items:center;
+  }
+  .status b { color:var(--text); font-weight:600; }
+  .status .amber { color:var(--amber); }
+  .status .sep { color:var(--line2); }
+  .pulse {
+    width:7px; height:7px; border-radius:50%; background:var(--amber);
+    box-shadow:0 0 0 0 rgba(242,180,92,.55); animation:pulse 2.6s ease-out infinite;
+  }
+  @keyframes pulse {
+    0%{box-shadow:0 0 0 0 rgba(242,180,92,.5);}
+    70%{box-shadow:0 0 0 7px rgba(242,180,92,0);}
+    100%{box-shadow:0 0 0 0 rgba(242,180,92,0);}
+  }
+
+  .summary { padding:22px 0 4px; }
+  .headline { font-size:22px; line-height:1.5; margin:0 0 10px; }
+  .lede { font-size:15px; color:var(--text); margin:0; }
+  .lede.muted { color:var(--muted); }
+
+  .panel {
+    border:1px solid var(--line); border-radius:12px;
+    background:var(--surface); padding:16px 16px 12px; margin-top:18px;
+  }
+  .panel-title {
+    font-family:var(--mono); font-size:11px; letter-spacing:.18em;
+    text-transform:uppercase; color:var(--amber); margin:0 0 12px;
+  }
+
+  .arts { list-style:none; margin:0; padding:0; }
+  .art { border-top:1px solid var(--line); }
+  .art:first-child { border-top:0; }
+  .art a {
+    display:block; padding:11px 2px; text-decoration:none; color:inherit;
+  }
+  .art a:hover .ttl { color:var(--amber); }
+  .art a:focus-visible { outline:2px solid var(--amber); outline-offset:2px; border-radius:6px; }
+  .cat {
+    display:inline-block; font-family:var(--mono); font-size:10.5px;
+    color:var(--amber); border:1px solid var(--line2); border-radius:4px;
+    padding:1px 6px; margin-bottom:4px; letter-spacing:.03em;
+  }
+  .ttl { display:block; font-size:14.5px; font-weight:500; line-height:1.5; }
+  .src {
+    display:block; font-family:var(--mono); font-size:11px;
+    color:var(--dim); margin-top:3px;
+  }
+
+  footer {
+    margin-top:26px; padding-top:16px; border-top:1px solid var(--line);
+    font-family:var(--mono); font-size:11px; color:var(--dim);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+  }
+  footer a { color:var(--muted); text-decoration:none; }
+
+  @media (prefers-reduced-motion: reduce) { .pulse { animation:none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Claude News Digest</div>
+    <div class="date">2026.12.21<span class="wd"> 月</span></div>
+    <div class="status">
+      <span class="pulse" aria-hidden="true"></span>
+      <span>UPDATED <b>09:54</b> JST</span>
+      <span class="sep">/</span>
+      <span>取得 <b>59</b> 件 &rarr; 掲載 <b class="amber">20</b> 件</span>
+      <span class="sep">/</span>
+      <span>直近48h</span>
+    </div>
+  </header>
+
+  <main>
+      <section class="summary">
+        <h1 class="headline">本日のダイジェスト</h1>
+        <p class="lede muted">本日は要約を生成できませんでした。記事一覧のみ掲載しています。</p>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">記事一覧(掲載 20 件)</h2>
+        <ul class="arts">
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1DbXBRV2U4akNxT1JiRHp4VkgxSGVFRWxSSEJ3SFktYThwSEc2Nk9kNGVhVVpXOU02bkpBY1JsQlo4ZUFVWTBPVGMxUi1nRXNqdUNScTcxYS0tMEZ4RnkxWllvbGtxT20taXc?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も - ITmedia</span>
+            <span class="src">ITmedia</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VZXJfNWhSUHFHSVBhY1dZZHR2ZzdLTjRwMDVpVEVGd2NscnE2YnVVNTI3Tkl1cU9SZzl4NkpOVE9ZSUhHdHA3VEc2TXhZRl9fcWc?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">「AIがより賢いAIを作る」連鎖を警戒 Anthropic、Claudeの能力を意図的に制限 - CNET Japan</span>
+            <span class="src">CNET Japan</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE1aN0pLU0hVdE9pM2g4WGZ5cFdGZTlmOG5GeUtFLWFtakRjbUI0cS04bVpoc1FscWE2RDVTVWVBTjFVenI2X0JCNlVfdjBJZC1nY2d1NTRGdzBVLTQ3TVlYVmZEOWYxRUxzY0FlODcyaW0xS092bUhxMkxMdW90UkE?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">「AIがより賢いAIを作る」連鎖を警戒 Anthropic、Claudeの能力を意図的に制限 - Yahoo!ニュース</span>
+            <span class="src">Yahoo!ニュース</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PYUJoMGVjRjg4TVFXRkRmb0ZmOTdIR0RyTXRRbUhiQUt0QlVQdTFfeU9qelBzb1lEd1VsX2UzeUxjcHlGTExaRU9JU0tUUUp3YmZYVHBRZXZkSmRWeWdzNnVDcXpYQQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">「足りなかったのはデータではなく知能だった」Anthropic生命科学責任者 - 株式会社エクサウィザーズ</span>
+            <span class="src">株式会社エクサウィザーズ</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5lM2hxdUI0eUEwVnoyWFp0VzZ0djBpTUM0UFg3QThhSDJ1OHlNYkQ2YWlvc1JhTTdfZzZDQnpJcWhFcEh1X3Yzc2s0d2JoNTctSnlOWGpla3E5OF9VeXF6LXhYdjNHMXpfQ3ZoTnV3?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AnthropicがClaudeによるAI研究支援を外部ユーザーに限りブロック — 自社研究は適用外という非対称な方針に批判の声 - ai.freelance-job.com</span>
+            <span class="src">ai.freelance-job.com</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5oajZKdWhPbUtpUVZFZWZsWGlXZVJMNzBETjJwS2dSN2lPcTBoVVRfbzFPaWF0bWtEU1JVSzF4Z1R4c2RVbkNJV0plQzA1QnJkSWVGNGMyVUhnOHJrdFllSHJWVzVRbHdRRWlVQ2lnckcycFEw?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claudeの事前学習研究を遮断…米中のAI格差6〜12カ月に「非常事態」 - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOTXM2Tm8yblNnTXBLSVBIcDdyUnNFa1B4NkQ3M3BHX1JsUmJaTjJ4NVJWdDdlLS1nYjFWTlFtNWM1S1RqS3FyLU9hSXFBbURFdDB3eGtPcnBVZ1FLdFA3R2l1X3gwY1R0cDFfbWw3cmhYLXNjVmhOd3E0LWxJVHYya3JReEMzTDNkcVFIRw?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">MIT + NO CLAUDEライセンスがAnthropicのコード利用を禁止、早くも1万1000スター - Pasquale Pillitteri</span>
+            <span class="src">Pasquale Pillitteri</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHN29SRGdrUnFnZ2stYmpoMnBxaFlxTExpQ0Y3TXZxXy1RNUZrRVh4dUw1dmFWcG9IdS12bkFuZmxuUVotdHZDNlUwRFpab0RoU3pv?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、次のOpusでLLMの事前学習の研究を制限 知らせずに応答を弱めた対策も認める - innovaTopia</span>
+            <span class="src">innovaTopia</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQSmRDZloxR3UtcmRTcHRwQ0RuUkd0Tm00bmIzekQxSUh6Smt2UXhSWDMtbWgxZDJIdmVjYlg5SUc0WVN4VVBWS0VkTGc0YlNfM3p0YTQwVjVRQzRHTUk0V2U5X3hzYzJqS0VzTUl2RHlHdHdYNG9tMzlXZXFCRnkyQ3hvVWI?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AnthropicがClaudeのプリトレーニング研究をブロック - Meteora Web</span>
+            <span class="src">Meteora Web</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5IdXZSc3E5c24xSE9mUmVOekRweFZoTC1SVzhVQm1KMmhTTUpNa2syOHdtY1dsc0Q0MFBfeW9Edkw0YUpfc1M5WGRmMUtYdE9rTHJmc2NyejlXQzJ2QW9LTVFFelBndzdPMVV2Sk1mckMtcVR5?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、Claudeの安全境界を厳格化―次世代Opusで大規模言語モデルの事前学習研究を遮断 - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBtbEVxQkdnYVJXdjRMcXltWEV5UVNBNkltakZ4NmlkSVcydWc3eWxodFN3RUxCSmV3TEpHNW81dHFYTklzWWtON28yZ3g1cHJzUTBXbmhLZFRwZnBqYTVzZmViZzFfcm1ubFc4TXFR?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">「AIがより賢いAIを作る」連鎖を警戒 Anthropic、Claudeの能力を意図的に制限 - au Webポータル</span>
+            <span class="src">au Webポータル</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5lYWNnNER4LUJyaWZ6U25DOUJ4SDYzWE4zNkRXQU1ITDRueEg2NEYwbG1SSVE2T09DdjN6T0ZLRFh1d2N3T1E3S0U1ZGJJRHFpMFAxcDlvOWZFTEVCdDlOWVJwQjdOdUFSakZPNTJvMTQ3VVVj?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AnthropicがAI研究開発にブレーキ 次世代Opusで事前学習研究を封鎖、大規模学習は6週間延期 - BigGo ファイナンス</span>
+            <span class="src">BigGo ファイナンス</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0c0RUZxaENqZzE0MTAyMWpqVENFMlh0d3FCVnhibzZUaEs4THIxTlV0dFlCeDBEeGg0ZS1yVzhIVzJMcEktOHBTUlRnQ1N3OEFwdDlXRDlKVFVnM2NIUDdMMm1QQmpmTjFyMFkyYi1EOEpFNjM4eko5NzFHbWtFd2lWUjhkeW8zZmhWVGo3QjgtS1doNzRnWA?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、次期Claude OpusでLLMの事前学習研究を制限へ - Unite.AI</span>
+            <span class="src">Unite.AI</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPYXA1TmQ5cmxIdEFzOXQ0azcwdkxNX3RqTndYZmhRVS1ha1h0TXlyY3otelR1ZjdpWU92X0JUR0pfbDR6aTVKTTNLUC1BNm85bGRJaEpuYzA4S1FuMlljV2RRZzJ1SXYtQ0hrSFJMdlpSRFBGcWJNc1FEeTBVTFNDcDBzdG0?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、2月9日にニューヨークでAgents Forumを開催すると発表 - Pasquale Pillitteri</span>
+            <span class="src">Pasquale Pillitteri</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWZkRE5TcVZUdUstU3JCVXZZU1BweG82WGRfSUc5TW8ySTdIM1dmMXZ6QmJQWF9KVjgzTVJVUzI3Sm1DcVVrM1ZwRGtGWVFZcEIyTy15aEdDYmVWenBtUHU4YkJTZVZJa3lXUDRPd0NweXpkV1hnQ2RtTWVoamN5WFhuVG1pXzlzYjVpdm5kVVY0V2w5NzBBWEF2YjRPMnM?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、次期Opus（Opus 5.6か）からLLM事前学習の研究をブロック - Pasquale Pillitteri</span>
+            <span class="src">Pasquale Pillitteri</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBCd01ncHVvYkNLRnFvWC1RUTRpWWtieUpPSUpyRUlScVRLbVFRalhNUGVKZ0hEdFhxUzNyUVJub3ByM2duM2ViQTZ3aFJmN1RvV3lKdGFZRjlNS0ZuYlUxRlp6THBNUVlMbXl6dHlB?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">AnthropicがClaudeの生成した270件の生物学仮説を実験検証するため最大1億ドルの助成金プログラムを開始 — 「AIは新しいアイデアを生めない」という批判に応える取り組み - ai.freelance-job.com</span>
+            <span class="src">ai.freelance-job.com</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiQkFVX3lxTE1YNk9TcDd4U0IwWGdJejgxa25BdHBaZFlSTW13Nl90LWFWTmdSRmVZVk11VFdiWjBZU0ZwdWJfRjJPdw?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">ClaudeがAIの作り方を教えてくれなくなる――Anthropicが次期Opusに課す新ルール - shiritomo</span>
+            <span class="src">shiritomo</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qQnFCNS1MUXZXaEQwck1HWTFNalY5cDM1dnBpWkpQQmlCX3RZZjVzVkZzd2ViX1dEcTJBeTRfZzF1ZUplWlpHRWNvdzRqeTNtMnc?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">「Claude」の表計算、無料版にも 関数は「やりたいこと」を言葉で伝えればOK - CNET Japan</span>
+            <span class="src">CNET Japan</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9naDRWNjlxdzNLRldBTnJscE9tRkVXWGExZjVPTm9lNFBGZ21pTWNBSDd4TG9KNlpsNmdXdUV3ZjBHalZCU0tRSUFyNW9FNUp5MTVTQUlNTXZhVGVBVkFsQkNfZ0RNeTdjWlgydkZtR2phWXpoY3lidXludHUwUQ?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Anthropic、次期Claude Opusで事前学習の研究を制限 - Meteora Web</span>
+            <span class="src">Meteora Web</span>
+          </a>
+        </li>
+        <li class="art">
+          <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hRUJzSVJIMzNFRmFLbUw4OUZOQnRqUWZSOFgtNF9KQlBrRjNraE8xOGRWQzA5aXZCRXU3a3h1MHBlTU9jRWc1Zk1id09zVmlUblE?oc=5" target="_blank" rel="noopener">
+            <span class="ttl">Claudeがメールから2段階認証コードを探し、承認後に入力 正式提供 - CNET Japan</span>
+            <span class="src">CNET Japan</span>
+          </a>
+        </li>
+        </ul>
+      </section>
+  </main>
+
+  <footer>
+    <span>自動生成 · GitHub Actions</span>
+    <a href="archive/">過去ログ</a>
+  </footer>
+</div>
+</body>
+</html>
